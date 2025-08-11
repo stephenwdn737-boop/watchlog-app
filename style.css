@@ -1,0 +1,166 @@
+/* Basic reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Background gradient */
+body {
+  background: linear-gradient(to bottom right, #b3ecff, #d6f5f5);
+  color: #333;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0099cc;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+header h1 {
+  font-size: 1.5rem;
+}
+
+header button {
+  background: #00b3b3;
+  border: none;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+header button:hover {
+  background: #008080;
+}
+
+/* Filter section */
+#filterSection {
+  margin-bottom: 15px;
+}
+
+#categoryFilter {
+  padding: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Watch list */
+#watchList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.watchCard {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.watchCard h3 {
+  color: #006680;
+}
+
+.categoryTag {
+  display: inline-block;
+  padding: 4px 8px;
+  background: #00cccc;
+  color: white;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  margin-bottom: 5px;
+}
+
+/* Form styling */
+#watchFormContainer {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+  margin-top: 10px;
+}
+
+#watchFormContainer.hidden {
+  display: none;
+}
+
+#watchFormContainer label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+#watchFormContainer input,
+#watchFormContainer select,
+#watchFormContainer textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#saveWatchBtn {
+  background: #00b3b3;
+  color: white;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+#cancelBtn {
+  background: #ccc;
+  color: black;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+#saveWatchBtn:hover {
+  background: #008080;
+}
+
+#cancelBtn:hover {
+  background: #999;
+}
+
+/* Buttons inside watch cards */
+.cardBtns {
+  margin-top: 8px;
+}
+
+.cardBtns button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+
+.editBtn {
+  background: #0099cc;
+  color: white;
+}
+
+.deleteBtn {
+  background: #cc0000;
+  color: white;
+}

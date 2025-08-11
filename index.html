@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch Log</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Watch Log</h1>
+    <button id="addWatchBtn">+ Add Watch</button>
+  </header>
+
+  <section id="filterSection">
+    <label for="categoryFilter">Filter by Category:</label>
+    <select id="categoryFilter">
+      <option value="all">All</option>
+    </select>
+  </section>
+
+  <main id="watchList"></main>
+
+  <!-- Add/Edit Form -->
+  <div id="watchFormContainer" class="hidden">
+    <h2 id="formTitle">Add New Watch</h2>
+    <input type="hidden" id="editIndex">
+    <label>Brand:</label>
+    <input type="text" id="brandInput" placeholder="Brand" required>
+    <label>Model:</label>
+    <input type="text" id="modelInput" placeholder="Model" required>
+    <label>Category:</label>
+    <select id="categoryInput"></select>
+    <label>Comments:</label>
+    <textarea id="commentsInput" placeholder="Comments"></textarea>
+    <button id="saveWatchBtn">Save</button>
+    <button id="cancelBtn">Cancel</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
